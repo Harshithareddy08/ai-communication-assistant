@@ -1,0 +1,10 @@
+streamlit
+pandas
+transformers
+torch
+sentence-transformers
+faiss-cpu
+openai
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
